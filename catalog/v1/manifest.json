@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "catalog_version": 1,
+  "country_code": "TR",
+  "catalog_file": "catalog_tr.json",
+  "updated_at": "2026-12-09T00:00:00Z",
+  "min_app_version": "1.0.0"
+}

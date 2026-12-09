@@ -1,0 +1,1788 @@
+{
+  "schema_version": 1,
+  "catalog_version": 1,
+  "country_code": "TR",
+  "updated_at": "2026-12-09T00:00:00Z",
+  "services": [
+    {
+      "catalog_id": "netflix_tr",
+      "name": "Netflix",
+      "category_slug": "entertainment",
+      "monogram_text": "N",
+      "brand_color_hex": "#B91C1C",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.netflix.com/youraccount",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "basic_monthly",
+          "name": "Temel",
+          "amount_minor": 25999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "standard_monthly",
+          "name": "Standart",
+          "amount_minor": 38999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "premium_monthly",
+          "name": "Özel",
+          "amount_minor": 49999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "spotify_tr",
+      "name": "Spotify",
+      "category_slug": "music",
+      "monogram_text": "S",
+      "brand_color_hex": "#15803D",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.spotify.com/tr-tr/account/overview/",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "individual_monthly",
+          "name": "Bireysel",
+          "amount_minor": 11500,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "student_monthly",
+          "name": "Öğrenci",
+          "amount_minor": 6000,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "duo_monthly",
+          "name": "Duo",
+          "amount_minor": 15900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "family_monthly",
+          "name": "Aile",
+          "amount_minor": 19900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "youtube_premium_tr",
+      "name": "YouTube Premium",
+      "category_slug": "entertainment",
+      "monogram_text": "YT",
+      "brand_color_hex": "#DC2626",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.youtube.com/paid_memberships",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "individual_monthly",
+          "name": "Bireysel",
+          "amount_minor": 11999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "student_monthly",
+          "name": "Öğrenci",
+          "amount_minor": 7999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "lite_monthly",
+          "name": "Premium Lite",
+          "amount_minor": 7999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "family_monthly",
+          "name": "Aile",
+          "amount_minor": 23999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "individual_yearly",
+          "name": "Bireysel Yıllık",
+          "amount_minor": 119999,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "amazon_prime_tr",
+      "name": "Amazon Prime",
+      "category_slug": "ecommerce",
+      "monogram_text": "AP",
+      "brand_color_hex": "#0284C7",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.amazon.com.tr/gp/primecentral",
+      "cancel_difficulty": 2,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "prime_monthly",
+          "name": "Prime Aylık",
+          "amount_minor": 9990,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "prime_adfree_monthly",
+          "name": "Prime + Reklamsız Video",
+          "amount_minor": 15980,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "hepsiburada_premium_tr",
+      "name": "Hepsiburada Premium",
+      "category_slug": "ecommerce",
+      "monogram_text": "HB",
+      "brand_color_hex": "#EA580C",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.hepsiburada.com/premium",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "premium_monthly",
+          "name": "Aylık",
+          "amount_minor": 6990,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "premium_yearly",
+          "name": "Yıllık",
+          "amount_minor": 53880,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "disney_plus_tr",
+      "name": "Disney+",
+      "category_slug": "entertainment",
+      "monogram_text": "D+",
+      "brand_color_hex": "#1D4ED8",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.disneyplus.com/tr-tr/account",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "standard_monthly",
+          "name": "Reklamlı Aylık",
+          "amount_minor": 24990,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "adfree_monthly",
+          "name": "Reklamsız Aylık",
+          "amount_minor": 44990,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "standard_yearly",
+          "name": "Reklamlı Yıllık",
+          "amount_minor": 249900,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        },
+        {
+          "plan_id": "adfree_yearly",
+          "name": "Reklamsız Yıllık",
+          "amount_minor": 449900,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "exxen_tr",
+      "name": "Exxen",
+      "category_slug": "entertainment",
+      "monogram_text": "EX",
+      "brand_color_hex": "#CA8A04",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.exxen.com/tr/settings",
+      "cancel_difficulty": 2,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "ads_monthly",
+          "name": "Reklamlı",
+          "amount_minor": 27050,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "adfree_monthly",
+          "name": "Reklamsız",
+          "amount_minor": 38166,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "exxenspor_monthly",
+          "name": "Exxenspor Reklamlı",
+          "amount_minor": 47805,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "exxenspor_adfree_monthly",
+          "name": "Exxenspor Reklamsız",
+          "amount_minor": 58921,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "blutv_tr",
+      "name": "Max (BluTV)",
+      "category_slug": "entertainment",
+      "monogram_text": "MAX",
+      "brand_color_hex": "#1E3A8A",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.hbomax.com/subscription",
+      "cancel_difficulty": 2,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "ads_monthly",
+          "name": "Reklamlı Aylık",
+          "amount_minor": 19990,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "standard_monthly",
+          "name": "Standart Aylık",
+          "amount_minor": 25990,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "ultimate_monthly",
+          "name": "Özel 4K Aylık",
+          "amount_minor": 29990,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "standard_yearly",
+          "name": "Standart Yıllık",
+          "amount_minor": 229900,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        },
+        {
+          "plan_id": "ultimate_yearly",
+          "name": "Özel 4K Yıllık",
+          "amount_minor": 299900,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "gain_tr",
+      "name": "GAİN",
+      "category_slug": "entertainment",
+      "monogram_text": "G",
+      "brand_color_hex": "#BE123C",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.gain.tv/hesabim",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "standard_monthly",
+          "name": "Standart Aylık",
+          "amount_minor": 24900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "standard_yearly",
+          "name": "Yıllık",
+          "amount_minor": 249000,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "tod_tr",
+      "name": "TOD",
+      "category_slug": "entertainment",
+      "monogram_text": "TOD",
+      "brand_color_hex": "#7C3AED",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.todtv.com.tr/hesabim",
+      "cancel_difficulty": 2,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "entertainment_monthly",
+          "name": "Eğlence Paketi",
+          "amount_minor": 22900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "spor_extra_monthly",
+          "name": "Taraftar / Spor",
+          "amount_minor": 41900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "super_lig_monthly",
+          "name": "Süper Lig",
+          "amount_minor": 47900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "super_dolu_monthly",
+          "name": "Süper Dolu",
+          "amount_minor": 52900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "tabii_tr",
+      "name": "tabii",
+      "category_slug": "entertainment",
+      "monogram_text": "TB",
+      "brand_color_hex": "#059669",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.tabii.com/tr/account",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "premium_monthly",
+          "name": "Premium Aylık",
+          "amount_minor": 9900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "s_sport_plus_tr",
+      "name": "S Sport Plus",
+      "category_slug": "entertainment",
+      "monogram_text": "SS+",
+      "brand_color_hex": "#E11D48",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.ssportplus.com/hesabim",
+      "cancel_difficulty": 2,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "standard_monthly",
+          "name": "Aylık",
+          "amount_minor": 39900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "standard_yearly",
+          "name": "Yıllık",
+          "amount_minor": 279900,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "tv_plus_tr",
+      "name": "TV+",
+      "category_slug": "entertainment",
+      "monogram_text": "TV+",
+      "brand_color_hex": "#1D4ED8",
+      "icon_type": "monogram",
+      "cancel_url": "https://tvplus.com.tr/",
+      "cancel_difficulty": 2,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "standard_monthly",
+          "name": "Aylık",
+          "amount_minor": 29900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "standard_yearly",
+          "name": "Yıllık",
+          "amount_minor": 270000,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "tivibu_go_tr",
+      "name": "Tivibu GO",
+      "category_slug": "entertainment",
+      "monogram_text": "TG",
+      "brand_color_hex": "#0369A1",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.tivibu.com.tr/",
+      "cancel_difficulty": 2,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "cinema_yearly",
+          "name": "Sinema Yıllık",
+          "amount_minor": 119900,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        },
+        {
+          "plan_id": "super_yearly",
+          "name": "Süper Yıllık",
+          "amount_minor": 139900,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "bein_connect_tr",
+      "name": "Digiturk beIN CONNECT",
+      "category_slug": "entertainment",
+      "monogram_text": "bC",
+      "brand_color_hex": "#6D28D9",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.digiturk.com.tr/online-islemler",
+      "cancel_difficulty": 3,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "taraftar_monthly",
+          "name": "Taraftar Aylık",
+          "amount_minor": 39900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "sporun_yildizi_monthly",
+          "name": "Sporun Yıldızı",
+          "amount_minor": 54900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "twitch_turbo_tr",
+      "name": "Twitch Turbo",
+      "category_slug": "entertainment",
+      "monogram_text": "TW",
+      "brand_color_hex": "#7C3AED",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.twitch.tv/subscriptions",
+      "cancel_difficulty": 1,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "turbo_monthly",
+          "name": "Turbo (~$6,99)",
+          "amount_minor": 34999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "chatgpt_plus_tr",
+      "name": "ChatGPT",
+      "category_slug": "ai_software",
+      "monogram_text": "GPT",
+      "brand_color_hex": "#0E5A46",
+      "icon_type": "monogram",
+      "cancel_url": "https://chatgpt.com/#settings/Subscription",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "go_monthly",
+          "name": "Go Aylık",
+          "amount_minor": 24999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "plus_monthly",
+          "name": "Plus Aylık",
+          "amount_minor": 99999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "claude_pro_tr",
+      "name": "Claude",
+      "category_slug": "ai_software",
+      "monogram_text": "CL",
+      "brand_color_hex": "#B45309",
+      "icon_type": "monogram",
+      "cancel_url": "https://claude.ai/settings/billing",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "pro_monthly",
+          "name": "Pro Aylık",
+          "amount_minor": 99999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "cursor_pro_tr",
+      "name": "Cursor",
+      "category_slug": "ai_software",
+      "monogram_text": "CR",
+      "brand_color_hex": "#111827",
+      "icon_type": "monogram",
+      "cancel_url": "https://cursor.com/dashboard",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "pro_monthly",
+          "name": "Pro (~$20/ay)",
+          "amount_minor": 99999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "pro_yearly",
+          "name": "Pro Yıllık (~$192)",
+          "amount_minor": 959999,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "perplexity_pro_tr",
+      "name": "Perplexity Pro",
+      "category_slug": "ai_software",
+      "monogram_text": "PX",
+      "brand_color_hex": "#0F766E",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.perplexity.ai/settings/account",
+      "cancel_difficulty": 1,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "pro_monthly",
+          "name": "Pro Aylık",
+          "amount_minor": 99999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "notion_plus_tr",
+      "name": "Notion",
+      "category_slug": "ai_software",
+      "monogram_text": "NT",
+      "brand_color_hex": "#1E293B",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.notion.so/my-account",
+      "cancel_difficulty": 1,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "plus_monthly",
+          "name": "Plus Aylık",
+          "amount_minor": 49999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "plus_ai_monthly",
+          "name": "Plus + AI Aylık",
+          "amount_minor": 99999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "capcut_pro_tr",
+      "name": "CapCut",
+      "category_slug": "ai_software",
+      "monogram_text": "CC",
+      "brand_color_hex": "#0F172A",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.capcut.com/",
+      "cancel_difficulty": 1,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "standard_monthly",
+          "name": "Standard Aylık",
+          "amount_minor": 19999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "pro_monthly",
+          "name": "Pro Aylık",
+          "amount_minor": 39999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "standard_yearly",
+          "name": "Standard Yıllık",
+          "amount_minor": 119999,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "onepassword_tr",
+      "name": "1Password",
+      "category_slug": "ai_software",
+      "monogram_text": "1P",
+      "brand_color_hex": "#0284C7",
+      "icon_type": "monogram",
+      "cancel_url": "https://my.1password.com/home",
+      "cancel_difficulty": 1,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "individual_monthly",
+          "name": "Bireysel Aylık",
+          "amount_minor": 4699,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "icloud_plus_tr",
+      "name": "iCloud+",
+      "category_slug": "cloud",
+      "monogram_text": "iC",
+      "brand_color_hex": "#0369A1",
+      "icon_type": "monogram",
+      "cancel_url": "https://support.apple.com/tr-tr/108047",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "storage_50gb_monthly",
+          "name": "50 GB",
+          "amount_minor": 4999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "storage_200gb_monthly",
+          "name": "200 GB",
+          "amount_minor": 16999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "storage_2tb_monthly",
+          "name": "2 TB",
+          "amount_minor": 54999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "storage_6tb_monthly",
+          "name": "6 TB",
+          "amount_minor": 169999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "google_one_tr",
+      "name": "Google One",
+      "category_slug": "cloud",
+      "monogram_text": "G1",
+      "brand_color_hex": "#1D4ED8",
+      "icon_type": "monogram",
+      "cancel_url": "https://one.google.com/settings",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "lite_30gb_monthly",
+          "name": "Lite 30 GB",
+          "amount_minor": 3799,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "basic_100gb_monthly",
+          "name": "100 GB Aylık",
+          "amount_minor": 8499,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "standard_200gb_monthly",
+          "name": "200 GB Aylık",
+          "amount_minor": 12999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "ai_plus_monthly",
+          "name": "AI Plus 400 GB",
+          "amount_minor": 19999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "premium_2tb_monthly",
+          "name": "2 TB Aylık",
+          "amount_minor": 35999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "ai_premium_2tb_monthly",
+          "name": "AI Pro 5 TB",
+          "amount_minor": 86999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "dropbox_tr",
+      "name": "Dropbox",
+      "category_slug": "cloud",
+      "monogram_text": "DB",
+      "brand_color_hex": "#2563EB",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.dropbox.com/account/plan",
+      "cancel_difficulty": 1,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "plus_2tb_monthly",
+          "name": "Plus 2 TB (~$9,99)",
+          "amount_minor": 49999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "apple_music_tr",
+      "name": "Apple Music",
+      "category_slug": "music",
+      "monogram_text": "AM",
+      "brand_color_hex": "#E11D48",
+      "icon_type": "monogram",
+      "cancel_url": "https://support.apple.com/tr-tr/118428",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "individual_monthly",
+          "name": "Bireysel",
+          "amount_minor": 8999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "student_monthly",
+          "name": "Öğrenci",
+          "amount_minor": 4999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "family_monthly",
+          "name": "Aile",
+          "amount_minor": 14999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "fizy_tr",
+      "name": "fizy",
+      "category_slug": "music",
+      "monogram_text": "F",
+      "brand_color_hex": "#D97706",
+      "icon_type": "monogram",
+      "cancel_url": "https://fizy.com/",
+      "cancel_difficulty": 2,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "premium_monthly",
+          "name": "Premium Aylık",
+          "amount_minor": 7500,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "premium_yearly",
+          "name": "Premium Yıllık",
+          "amount_minor": 73500,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "deezer_tr",
+      "name": "Deezer",
+      "category_slug": "music",
+      "monogram_text": "DZ",
+      "brand_color_hex": "#7C3AED",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.deezer.com/account/subscription",
+      "cancel_difficulty": 1,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "premium_monthly",
+          "name": "Premium Aylık",
+          "amount_minor": 5999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "premium_yearly",
+          "name": "Premium Yıllık",
+          "amount_minor": 53999,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "muud_tr",
+      "name": "Muud",
+      "category_slug": "music",
+      "monogram_text": "MU",
+      "brand_color_hex": "#0284C7",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.muud.com.tr/",
+      "cancel_difficulty": 2,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "premium_monthly",
+          "name": "Premium Aylık",
+          "amount_minor": 4999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "premium_yearly",
+          "name": "Premium Yıllık",
+          "amount_minor": 24999,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "mubi_tr",
+      "name": "MUBI",
+      "category_slug": "entertainment",
+      "monogram_text": "M",
+      "brand_color_hex": "#1E293B",
+      "icon_type": "monogram",
+      "cancel_url": "https://mubi.com/tr/settings/subscription",
+      "cancel_difficulty": 1,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "standard_monthly",
+          "name": "Aylık",
+          "amount_minor": 22900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "student_monthly",
+          "name": "Öğrenci",
+          "amount_minor": 12900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "standard_yearly",
+          "name": "Yıllık",
+          "amount_minor": 198000,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "trendyol_plus_tr",
+      "name": "Trendyol Plus",
+      "category_slug": "ecommerce",
+      "monogram_text": "T+",
+      "brand_color_hex": "#C2410C",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.trendyol.com/hesabim",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "plus_monthly",
+          "name": "Aylık",
+          "amount_minor": 7500,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "yemeksepeti_ypro_tr",
+      "name": "Yemeksepeti Ypro",
+      "category_slug": "ecommerce",
+      "monogram_text": "YP",
+      "brand_color_hex": "#E11D48",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.yemeksepeti.com/",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "ypro_monthly",
+          "name": "Aylık",
+          "amount_minor": 14999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "ypro_yearly",
+          "name": "Yıllık",
+          "amount_minor": 134990,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "getir_plus_tr",
+      "name": "GetirPlus",
+      "category_slug": "ecommerce",
+      "monogram_text": "GP",
+      "brand_color_hex": "#5B21B6",
+      "icon_type": "monogram",
+      "cancel_url": "https://getir.com/",
+      "cancel_difficulty": 1,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "plus_monthly",
+          "name": "Aylık",
+          "amount_minor": 12999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "github_copilot_tr",
+      "name": "GitHub Copilot",
+      "category_slug": "ai_software",
+      "monogram_text": "GH",
+      "brand_color_hex": "#223A59",
+      "icon_type": "monogram",
+      "cancel_url": "https://github.com/settings/billing",
+      "cancel_difficulty": 1,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "pro_monthly",
+          "name": "Pro (~$10/ay)",
+          "amount_minor": 50500,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "pro_yearly",
+          "name": "Pro Yıllık (~$100)",
+          "amount_minor": 505000,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "microsoft_365_tr",
+      "name": "Microsoft 365",
+      "category_slug": "ai_software",
+      "monogram_text": "M365",
+      "brand_color_hex": "#2563EB",
+      "icon_type": "monogram",
+      "cancel_url": "https://account.microsoft.com/services",
+      "cancel_difficulty": 2,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "personal_monthly",
+          "name": "Bireysel Aylık",
+          "amount_minor": 32999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "family_monthly",
+          "name": "Aile Aylık",
+          "amount_minor": 40999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "personal_yearly",
+          "name": "Bireysel Yıllık",
+          "amount_minor": 329999,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        },
+        {
+          "plan_id": "family_yearly",
+          "name": "Aile Yıllık",
+          "amount_minor": 409999,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "adobe_cc_tr",
+      "name": "Adobe Creative Cloud",
+      "category_slug": "ai_software",
+      "monogram_text": "Ad",
+      "brand_color_hex": "#991B1B",
+      "icon_type": "monogram",
+      "cancel_url": "https://account.adobe.com/plans",
+      "cancel_difficulty": 3,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "photography_monthly",
+          "name": "Fotoğrafçılık (1 TB)",
+          "amount_minor": 66900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "student_all_apps_monthly",
+          "name": "Öğrenci Tüm Uyg.",
+          "amount_minor": 47880,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "all_apps_monthly",
+          "name": "Tüm Uygulamalar",
+          "amount_minor": 229900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "canva_pro_tr",
+      "name": "Canva Pro",
+      "category_slug": "ai_software",
+      "monogram_text": "Cv",
+      "brand_color_hex": "#0891B2",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.canva.com/settings/billing-and-teams",
+      "cancel_difficulty": 1,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "pro_monthly",
+          "name": "Pro Aylık",
+          "amount_minor": 24000,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "pro_yearly",
+          "name": "Pro Yıllık",
+          "amount_minor": 192000,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "xbox_game_pass_tr",
+      "name": "Xbox Game Pass",
+      "category_slug": "gaming",
+      "monogram_text": "XG",
+      "brand_color_hex": "#15803D",
+      "icon_type": "monogram",
+      "cancel_url": "https://account.microsoft.com/services",
+      "cancel_difficulty": 2,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "core_monthly",
+          "name": "Essential",
+          "amount_minor": 26900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "premium_monthly",
+          "name": "Premium",
+          "amount_minor": 40900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "pc_monthly",
+          "name": "PC Game Pass",
+          "amount_minor": 41900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "ultimate_monthly",
+          "name": "Ultimate",
+          "amount_minor": 52900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "playstation_plus_tr",
+      "name": "PlayStation Plus",
+      "category_slug": "gaming",
+      "monogram_text": "PS",
+      "brand_color_hex": "#1E40AF",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.playstation.com/tr-tr/support/subscriptions/cancel-playstation-store-subscription/",
+      "cancel_difficulty": 2,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "essential_monthly",
+          "name": "Essential Aylık",
+          "amount_minor": 40000,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "extra_monthly",
+          "name": "Extra Aylık",
+          "amount_minor": 60000,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "deluxe_monthly",
+          "name": "Deluxe Aylık",
+          "amount_minor": 71000,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "essential_yearly",
+          "name": "Essential Yıllık",
+          "amount_minor": 289000,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        },
+        {
+          "plan_id": "extra_yearly",
+          "name": "Extra Yıllık",
+          "amount_minor": 481000,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        },
+        {
+          "plan_id": "deluxe_yearly",
+          "name": "Deluxe Yıllık",
+          "amount_minor": 556000,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "ea_play_tr",
+      "name": "EA Play",
+      "category_slug": "gaming",
+      "monogram_text": "EA",
+      "brand_color_hex": "#DC2626",
+      "icon_type": "monogram",
+      "cancel_url": "https://myaccount.ea.com/cp-ui/subscriptions/index",
+      "cancel_difficulty": 1,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "standard_monthly",
+          "name": "Aylık",
+          "amount_minor": 21999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "standard_yearly",
+          "name": "Yıllık",
+          "amount_minor": 149999,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "geforce_now_tr",
+      "name": "GeForce NOW (GAME+)",
+      "category_slug": "gaming",
+      "monogram_text": "GFN",
+      "brand_color_hex": "#16A34A",
+      "icon_type": "monogram",
+      "cancel_url": "https://gameplus.com.tr/hesabim",
+      "cancel_difficulty": 2,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "performance_monthly",
+          "name": "Performance Aylık",
+          "amount_minor": 59900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "performance_quarterly",
+          "name": "Performance 3 Aylık",
+          "amount_minor": 170700,
+          "currency_code": "TRY",
+          "billing_cycle": "quarterly"
+        },
+        {
+          "plan_id": "performance_yearly",
+          "name": "Performance Yıllık",
+          "amount_minor": 658800,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "discord_nitro_tr",
+      "name": "Discord Nitro",
+      "category_slug": "gaming",
+      "monogram_text": "DC",
+      "brand_color_hex": "#4F46E5",
+      "icon_type": "monogram",
+      "cancel_url": "https://discord.com/channels/@me",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "basic_monthly",
+          "name": "Basic (~$2,99)",
+          "amount_minor": 14999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "nitro_monthly",
+          "name": "Nitro (~$9,99)",
+          "amount_minor": 48999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "nitro_yearly",
+          "name": "Nitro Yıllık (~$99,99)",
+          "amount_minor": 489999,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "duolingo_super_tr",
+      "name": "Duolingo Super",
+      "category_slug": "education",
+      "monogram_text": "DL",
+      "brand_color_hex": "#16A34A",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.duolingo.com/settings/plus",
+      "cancel_difficulty": 1,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "individual_monthly",
+          "name": "Bireysel Aylık",
+          "amount_minor": 29999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "individual_yearly",
+          "name": "Bireysel Yıllık",
+          "amount_minor": 119999,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        },
+        {
+          "plan_id": "family_yearly",
+          "name": "Aile Yıllık",
+          "amount_minor": 179999,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "storytel_tr",
+      "name": "Storytel",
+      "category_slug": "education",
+      "monogram_text": "ST",
+      "brand_color_hex": "#EA580C",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.storytel.com/tr/my-account",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "unlimited_monthly",
+          "name": "Sınırsız Aylık",
+          "amount_minor": 32999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "unlimited_yearly",
+          "name": "Sınırsız Yıllık",
+          "amount_minor": 197999,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        },
+        {
+          "plan_id": "family_monthly",
+          "name": "Aile Aylık",
+          "amount_minor": 49999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "udemy_personal_tr",
+      "name": "Udemy Kişisel Plan",
+      "category_slug": "education",
+      "monogram_text": "Ud",
+      "brand_color_hex": "#7C3AED",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.udemy.com/user/manage-subscriptions/",
+      "cancel_difficulty": 1,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "personal_monthly",
+          "name": "Kişisel Plan Aylık",
+          "amount_minor": 24000,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "busuu_tr",
+      "name": "Busuu",
+      "category_slug": "education",
+      "monogram_text": "BS",
+      "brand_color_hex": "#2563EB",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.busuu.com/dashboard",
+      "cancel_difficulty": 1,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "premium_monthly",
+          "name": "Premium Aylık",
+          "amount_minor": 31900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "macfit_tr",
+      "name": "MACFit",
+      "category_slug": "health",
+      "monogram_text": "MF",
+      "brand_color_hex": "#BE123C",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.macfit.com/",
+      "cancel_difficulty": 3,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "classic_monthly",
+          "name": "Classic Aylık",
+          "amount_minor": 165000,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "gold_monthly",
+          "name": "Gold Aylık",
+          "amount_minor": 229900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "meditopia_tr",
+      "name": "Meditopia",
+      "category_slug": "health",
+      "monogram_text": "MD",
+      "brand_color_hex": "#4338CA",
+      "icon_type": "monogram",
+      "cancel_url": "https://meditopia.com/tr/",
+      "cancel_difficulty": 1,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "premium_monthly",
+          "name": "Premium Aylık",
+          "amount_minor": 17999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "telegram_premium_tr",
+      "name": "Telegram Premium",
+      "category_slug": "other",
+      "monogram_text": "TG+",
+      "brand_color_hex": "#0284C7",
+      "icon_type": "monogram",
+      "cancel_url": "https://telegram.org/faq",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "premium_monthly",
+          "name": "Aylık",
+          "amount_minor": 18999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "premium_yearly",
+          "name": "Yıllık",
+          "amount_minor": 135999,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "x_premium_tr",
+      "name": "X Premium",
+      "category_slug": "other",
+      "monogram_text": "X",
+      "brand_color_hex": "#0F172A",
+      "icon_type": "monogram",
+      "cancel_url": "https://x.com/settings/manage_subscription",
+      "cancel_difficulty": 1,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "basic_monthly",
+          "name": "Temel Aylık",
+          "amount_minor": 6750,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "premium_monthly",
+          "name": "Premium Aylık",
+          "amount_minor": 18000,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "premium_yearly",
+          "name": "Premium Yıllık",
+          "amount_minor": 188399,
+          "currency_code": "TRY",
+          "billing_cycle": "yearly"
+        },
+        {
+          "plan_id": "premium_plus_monthly",
+          "name": "Premium+ Aylık",
+          "amount_minor": 174000,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "linkedin_premium_tr",
+      "name": "LinkedIn Premium",
+      "category_slug": "other",
+      "monogram_text": "in",
+      "brand_color_hex": "#0369A1",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.linkedin.com/mypreferences/d/manage-subscription",
+      "cancel_difficulty": 2,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "career_monthly",
+          "name": "Career Aylık",
+          "amount_minor": 10999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        },
+        {
+          "plan_id": "business_monthly",
+          "name": "Business Aylık",
+          "amount_minor": 21999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "meta_verified_tr",
+      "name": "Meta Verified",
+      "category_slug": "other",
+      "monogram_text": "MV",
+      "brand_color_hex": "#2563EB",
+      "icon_type": "monogram",
+      "cancel_url": "https://accountscenter.instagram.com/",
+      "cancel_difficulty": 2,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "standard_monthly",
+          "name": "Standart Aylık",
+          "amount_minor": 25999,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "turkcell_fatura_tr",
+      "name": "Turkcell Hat Faturası",
+      "category_slug": "utility",
+      "monogram_text": "TC",
+      "brand_color_hex": "#EAB308",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.turkcell.com.tr/hesabim",
+      "cancel_difficulty": 3,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "monthly_bill",
+          "name": "Aylık Fatura",
+          "amount_minor": 45000,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "vodafone_fatura_tr",
+      "name": "Vodafone Hat Faturası",
+      "category_slug": "utility",
+      "monogram_text": "VF",
+      "brand_color_hex": "#DC2626",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.vodafone.com.tr/yanimda",
+      "cancel_difficulty": 3,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "monthly_bill",
+          "name": "Aylık Fatura",
+          "amount_minor": 45000,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "turk_telekom_fatura_tr",
+      "name": "Türk Telekom Hat Faturası",
+      "category_slug": "utility",
+      "monogram_text": "TT",
+      "brand_color_hex": "#0284C7",
+      "icon_type": "monogram",
+      "cancel_url": "https://onlineislemler.turktelekom.com.tr/",
+      "cancel_difficulty": 3,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "monthly_bill",
+          "name": "Aylık Fatura",
+          "amount_minor": 40000,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "turknet_internet_tr",
+      "name": "TurkNet Ev İnterneti",
+      "category_slug": "utility",
+      "monogram_text": "TN",
+      "brand_color_hex": "#1D4ED8",
+      "icon_type": "monogram",
+      "cancel_url": "https://turk.net/online-islemler",
+      "cancel_difficulty": 2,
+      "is_popular_tr": true,
+      "plans": [
+        {
+          "plan_id": "gigafiber_monthly",
+          "name": "GigaFiber / Sabit İnternet",
+          "amount_minor": 94990,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "superonline_tr",
+      "name": "Turkcell Superonline",
+      "category_slug": "utility",
+      "monogram_text": "SO",
+      "brand_color_hex": "#CA8A04",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.superonline.net/hesabim",
+      "cancel_difficulty": 3,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "fiber_monthly",
+          "name": "Fiber Ev İnterneti",
+          "amount_minor": 95000,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "turk_telekom_internet_tr",
+      "name": "Türk Telekom Ev İnterneti",
+      "category_slug": "utility",
+      "monogram_text": "TTI",
+      "brand_color_hex": "#0369A1",
+      "icon_type": "monogram",
+      "cancel_url": "https://onlineislemler.turktelekom.com.tr/",
+      "cancel_difficulty": 3,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "home_internet_monthly",
+          "name": "Ev İnterneti",
+          "amount_minor": 105000,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "vodafone_internet_tr",
+      "name": "Vodafone Ev İnterneti",
+      "category_slug": "utility",
+      "monogram_text": "VFI",
+      "brand_color_hex": "#B91C1C",
+      "icon_type": "monogram",
+      "cancel_url": "https://www.vodafone.com.tr/ev-interneti",
+      "cancel_difficulty": 3,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "home_internet_monthly",
+          "name": "Ev İnterneti",
+          "amount_minor": 88900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "catalog_id": "kablonet_tr",
+      "name": "Türksat Kablonet",
+      "category_slug": "utility",
+      "monogram_text": "KN",
+      "brand_color_hex": "#0F766E",
+      "icon_type": "monogram",
+      "cancel_url": "https://online.turksatkablo.com.tr/",
+      "cancel_difficulty": 3,
+      "is_popular_tr": false,
+      "plans": [
+        {
+          "plan_id": "home_internet_monthly",
+          "name": "Kablonet Ev İnterneti",
+          "amount_minor": 79900,
+          "currency_code": "TRY",
+          "billing_cycle": "monthly"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abonesin — Gizlilik Politikası ve KVKK Aydınlatma Metni</title>
+  <style>
+    :root {
+      --bg: #f6f5f1;
+      --surface: #ffffff;
+      --ink: #121417;
+      --muted: #636972;
+      --brand: #0e5a46;
+      --border: #e5e2da;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1115;
+        --surface: #161b22;
+        --ink: #f3f4f6;
+        --muted: #949da9;
+        --brand: #2bb388;
+        --border: #262e3a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--brand);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 15px;
+    }
+    a {
+      color: var(--brand);
+      text-decoration: underline;
+    }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    footer {
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">Abonesin: Abonelik Takip · com.abonesin.app</div>
+      <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+      <p class="meta">Son güncelleme: 10 Aralık 2026 · Sürüm 1.0 · Geliştirici: Tunahan Onursal Demiral</p>
+    </header>
+
+    <section>
+      <h2>1. Temel İlke: Sıfır Veri Toplama (Local-First)</h2>
+      <p>
+        <strong>Abonesin</strong>, gizlilik öncelikli (Local-First) mimariyle geliştirilmiştir.
+        Uygulamaya girdiğiniz abonelik adları, paket tutarları, ödeme tarihleri, ödeme geçmişi,
+        ortak plan kişi sayıları ve isteğe bağlı serbest metin kart etiketleri yalnızca kendi
+        cihazınızda saklanır. Hiçbir kişisel veya finansal veri sunucularımıza veya üçüncü
+        taraflara aktarılmaz.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Sıfır Telemetri, Sıfır Reklam ve İşlenmeyen Veriler</h2>
+      <ul>
+        <li>Üçüncü taraf analitik, reklam, profilleme veya çökme izleme SDK'sı bulunmaz.</li>
+        <li>Kredi/banka kartı numarası, son kullanma tarihi, CVV, IBAN veya banka giriş bilgisi asla istenmez ve saklanmaz.</li>
+        <li>SMS okuma, bildirim dinleme, konum, rehber, kamera veya mikrofon izni kullanılmaz.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Cihaz İçi Şifreleme ve Güvenlik</h2>
+      <p>
+        Yerel veritabanı <strong>SQLCipher (AES-256)</strong> ile şifrelenir ve 256-bit şifreleme
+        anahtarı donanım destekli <strong>Android Keystore</strong> içinde tutulur. Android
+        otomatik bulut yedeklemesi (<code>allowBackup</code>) devre dışıdır. Kullanıcı isteğe
+        bağlı olarak biyometrik kilit ve son uygulamalarda gizleme (<code>FLAG_SECURE</code>)
+        özelliklerini etkinleştirebilir.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Anonim Marka Kataloğu Güncellemesi</h2>
+      <p>
+        Hazır servis şablonları uygulama içinde çevrimdışı olarak gelir. İsteğe bağlı katalog
+        güncellemesi yalnızca HTTPS üzerinden anonim statik JSON dosyası indirir; cihaz kimliği,
+        hesap bilgisi veya kişisel abonelik verisi göndermez.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. 6698 Sayılı KVKK Kapsamında Haklarınız ve Kalıcı Veri Silme</h2>
+      <p>
+        Tüm verileriniz yalnızca kendi cihazınızda işlendiğinden tam kontrol size aittir.
+        Uygulama içi <strong>Ayarlar &gt; Tüm Verilerimi Kalıcı Olarak Sil</strong> seçeneğiyle
+        tüm veritabanı dosyalarını, Android Keystore şifreleme anahtarını, zamanlanmış yerel
+        bildirimleri ve arka plan görevlerini tek adımda geri döndürülemez biçimde silebilirsiniz.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Marka Yasal Uyarısı (6769 Sayılı SMK md. 7/5)</h2>
+      <p>
+        Uygulama kataloğunda yer alan dijital servis isimleri ilgili hak sahiplerinin tescilli
+        ticari markalarıdır ve yalnızca bilgilendirme/tanımlama (Nominative Fair Use) amacıyla
+        metin olarak kullanılır. Abonesin bağımsız bir uygulamadır; hiçbir servis sağlayıcıyla
+        ortaklığı veya sponsorluğu bulunmamaktadır.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Veri Sorumlusu ve İletişim</h2>
+      <p>
+        6698 sayılı KVKK ve Google Play Kullanıcı Verileri Politikası kapsamında veri sorumlusu
+        ve uygulama geliştiricisi bilgileri aşağıdadır:
+      </p>
+      <ul>
+        <li><strong>Veri Sorumlusu / Geliştirici:</strong> Tunahan Onursal Demiral</li>
+        <li><strong>Destek ve Gizlilik İletişim E-postası:</strong> <a href="mailto:destek.abonesin@gmail.com">destek.abonesin@gmail.com</a></li>
+        <li><strong>Resmi Gizlilik Politikası Adresi:</strong> <a href="https://tuonde.github.io/abonesin/privacy-policy.html">https://tuonde.github.io/abonesin/privacy-policy.html</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      Abonesin: Abonelik Takip · Tunahan Onursal Demiral · destek.abonesin@gmail.com · Sürüm 1.0.0
+    </footer>
+  </main>
+</body>
+</html>
